@@ -3,7 +3,7 @@
 import { useEffect, type RefObject } from 'react';
 
 /** Native dialog makes the background inert; explicit cycling keeps Tab inside the content. */
-export function useModalDialog(open: boolean, ref: RefObject<HTMLDialogElement>) {
+export function useModalDialog(open: boolean, ref: RefObject<HTMLDialogElement | null>) {
   useEffect(() => {
     const dialog = ref.current;
     if (!dialog || !open) return;
