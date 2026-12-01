@@ -159,7 +159,7 @@ export default function ErpParaDistribuidorasPage() {
         headline="ERP para distribuidoras que precisam controlar pedidos, estoque, financeiro e cobrança."
         subheadline="O Luga ERP centraliza a operação de empresas que vendem, entregam, compram e cobram todos os dias."
         primaryHref="#formulario"
-        trustItems={["Preço sob consulta", "No ar em menos de 1 semana", "Tudo incluso"]}
+        trustItems={["Preço sob consulta", "Demonstração gratuita", "Usuários ilimitados"]}
       />
 
       <PainPointsSection

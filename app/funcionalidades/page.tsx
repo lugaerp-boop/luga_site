@@ -164,7 +164,7 @@ const modules: {
       "Fluxo de caixa projetado vs. realizado",
       "DRE e Capital de Giro",
       "Comparativo PMR x PMP",
-      "Visão consolidada por período e por filial",
+      "Visão consolidada por período",
     ],
     visual: "fluxo",
   },
