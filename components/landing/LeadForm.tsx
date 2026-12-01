@@ -50,6 +50,12 @@ export default function LeadForm({ defaultSegment }: LeadFormProps) {
     setErrorMsg("");
 
     const formData = new FormData(e.currentTarget);
+    if (formText(formData, "website")) {
+      setState("success");
+      formRef.current?.reset();
+      submitting.current = false;
+      return;
+    }
     const data = {
       from_name: formText(formData, "from_name"),
       company: formText(formData, "company"),
@@ -118,6 +124,10 @@ export default function LeadForm({ defaultSegment }: LeadFormProps) {
       onInvalidCapture={markInvalidField}
       aria-busy={state === "loading"}
     >
+      <div className="hidden" aria-hidden="true">
+        <label htmlFor="lead_website">Site</label>
+        <input id="lead_website" name="website" type="text" tabIndex={-1} autoComplete="off" />
+      </div>
       <div>
         <label
           htmlFor="lead_name"
