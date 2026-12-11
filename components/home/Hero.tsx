@@ -82,7 +82,7 @@ export default function Hero() {
             {/* CTAs */}
             <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3 sm:gap-4">
               <Link
-                href="/demonstracao"
+                href="/demonstracao#formulario"
                 data-event="click_demo"
                 className="inline-flex items-center justify-center gap-2 text-base py-3.5 px-7 rounded-lg font-semibold text-luga-dark bg-white hover:bg-luga-bg active:scale-[0.98] transition-all duration-200 shadow-md hover:shadow-lg"
               >

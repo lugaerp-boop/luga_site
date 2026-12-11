@@ -36,7 +36,7 @@ export default function Header() {
         <nav className="hidden lg:flex items-center gap-6" aria-label="Navegação principal">
           {navLinks.map(link => <Link key={link.href} href={link.href} className="text-sm font-medium text-gray-700 hover:text-luga-royal">{link.label}</Link>)}
         </nav>
-        <Link href="/demonstracao" data-event="click_demo" className="hidden lg:inline-flex btn-primary text-sm py-2.5 px-5">Agendar demonstração</Link>
+        <Link href="/demonstracao#formulario" data-event="click_demo" className="hidden lg:inline-flex btn-primary text-sm py-2.5 px-5">Agendar demonstração</Link>
         <button type="button" className="lg:hidden p-2 rounded-lg text-gray-700 hover:bg-gray-100"
           onClick={() => setMenuOpen(true)} aria-label="Abrir menu" aria-haspopup="dialog" aria-controls="mobile-menu" aria-expanded={menuOpen}>
           <Menu size={24} />
@@ -53,7 +53,7 @@ export default function Header() {
       <nav className="flex flex-col gap-2" aria-label="Menu mobile">
         {navLinks.map(link => <Link key={link.href} href={link.href} onClick={() => setMenuOpen(false)} className="text-lg font-semibold py-3 border-b border-gray-100">{link.label}</Link>)}
       </nav>
-      <Link href="/demonstracao" onClick={() => setMenuOpen(false)} data-event="click_demo" className="btn-primary w-full text-center mt-6">Agendar demonstração gratuita</Link>
+      <Link href="/demonstracao#formulario" onClick={() => setMenuOpen(false)} data-event="click_demo" className="btn-primary w-full text-center mt-6">Agendar demonstração gratuita</Link>
     </dialog>
   </header>;
 }
