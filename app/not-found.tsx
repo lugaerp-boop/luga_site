@@ -21,7 +21,7 @@ export default function NotFound() {
             Voltar ao início
           </Link>
           <Link
-            href="/demonstracao"
+            href="/demonstracao#formulario"
             className="btn-secondary inline-flex items-center gap-2"
           >
             Agendar demonstração

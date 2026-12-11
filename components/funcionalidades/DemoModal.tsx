@@ -32,7 +32,7 @@ export default function DemoModal() {
           <li>Converse sobre os módulos e o plano para sua operação.</li>
           <li>Entenda os próximos passos de implantação e treinamento.</li>
         </ul>
-        <Link href="/demonstracao" onClick={() => setOpen(false)} data-event="click_demo" className="btn-primary w-full">
+        <Link href="/demonstracao#formulario" onClick={() => setOpen(false)} data-event="click_demo" className="btn-primary w-full">
           Solicitar demonstração <ArrowRight size={18} />
         </Link>
         <p className="text-xs text-luga-text-secondary mt-4 text-center">Gratuita e sem compromisso. Nossa equipe confirma o horário com você.</p>

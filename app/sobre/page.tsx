@@ -187,7 +187,7 @@ export default function SobrePage() {
                 <Mail size={16} />
                 lugaerp@gmail.com
               </a>
-              <Link href="/demonstracao" className="btn-primary inline-flex text-sm">
+              <Link href="/demonstracao#formulario" className="btn-primary inline-flex text-sm">
                 Falar com a equipe
                 <ArrowRight size={16} />
               </Link>

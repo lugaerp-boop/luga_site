@@ -24,7 +24,7 @@ function WhatsAppIcon({ size = 14 }: { size?: number }) {
 
 const productLinks = [
   { href: "/funcionalidades", label: "Funcionalidades" },
-  { href: "/demonstracao", label: "Agendar demonstração" },
+  { href: "/demonstracao#formulario", label: "Agendar demonstração" },
   { href: "/#modulos", label: "Módulos" },
 ];
 
@@ -167,7 +167,7 @@ export default function Footer() {
                 Quer ver o sistema antes de decidir?
               </p>
               <Link
-                href="/demonstracao"
+                href="/demonstracao#formulario"
                 data-event="click_demo"
                 className="text-xs font-semibold text-luga-accent hover:text-luga-light transition-colors flex items-center gap-1"
               >

@@ -148,7 +148,7 @@ export default function Pricing() {
           <p className="text-sm text-luga-text-secondary">
             Quer ver funcionando antes de decidir?{" "}
             <Link
-              href="/demonstracao"
+              href="/demonstracao#formulario"
               data-event="click_demo"
               className="text-luga-royal font-semibold hover:text-luga-accent underline transition-colors inline-flex items-center gap-1"
             >

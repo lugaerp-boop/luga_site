@@ -329,7 +329,7 @@ export default function FuncionalidadesPage() {
                       </li>
                     ))}
                   </ul>
-                  <Link href="/demonstracao" className="btn-primary inline-flex text-sm">
+                  <Link href="/demonstracao#formulario" className="btn-primary inline-flex text-sm">
                     Solicitar demonstração
                     <ArrowRight size={16} />
                   </Link>
@@ -364,7 +364,7 @@ export default function FuncionalidadesPage() {
               Agende uma demonstração gratuita e veja o sistema funcionando
               para o seu tipo de negócio.
             </p>
-            <Link href="/demonstracao" className="btn-primary text-base py-4 px-8 inline-flex">
+            <Link href="/demonstracao#formulario" className="btn-primary text-base py-4 px-8 inline-flex">
               Solicitar demonstração gratuita
               <ArrowRight size={18} />
             </Link>

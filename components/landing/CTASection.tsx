@@ -18,7 +18,7 @@ export default function CTASection({
   title,
   subtitle,
   primaryLabel = "Agendar demonstração gratuita",
-  primaryHref = "/demonstracao",
+  primaryHref = "/demonstracao#formulario",
   whatsappMessage,
   dark = true,
 }: CTASectionProps) {

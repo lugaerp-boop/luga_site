@@ -34,7 +34,7 @@ export default function FinalCTA() {
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link
-              href="/demonstracao"
+              href="/demonstracao#formulario"
               data-event="click_demo"
               className="inline-flex items-center justify-center gap-2 text-base py-4 px-8 rounded-lg font-semibold text-luga-dark bg-white hover:bg-luga-bg active:scale-[0.98] transition-all duration-200 shadow-md hover:shadow-lg"
             >
