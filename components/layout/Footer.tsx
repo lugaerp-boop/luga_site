@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Mail, ArrowRight } from "lucide-react";
 import { whatsappUrl } from "@/lib/whatsapp";
-import { INSTAGRAM_URL } from "@/lib/instagram";
+import { INSTAGRAM_HANDLE, INSTAGRAM_URL } from "@/lib/instagram";
 
 function InstagramIcon({ size = 14 }: { size?: number }) {
   return (
@@ -158,7 +158,7 @@ export default function Footer() {
                 <div className="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center flex-shrink-0 group-hover:bg-[#E1306C] transition-colors">
                   <InstagramIcon />
                 </div>
-                @luga_erp
+                {INSTAGRAM_HANDLE}
               </a>
             </div>
 

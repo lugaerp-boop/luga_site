@@ -2,7 +2,7 @@ import { pageMetadata } from "@/lib/metadata";
 import AnimatedSection from "@/components/shared/AnimatedSection";
 import WhatsAppForm from "@/components/contact/WhatsAppForm";
 import { whatsappUrl } from "@/lib/whatsapp";
-import { INSTAGRAM_URL } from "@/lib/instagram";
+import { INSTAGRAM_HANDLE, INSTAGRAM_URL } from "@/lib/instagram";
 import { Mail, Clock, Monitor, Headphones, Handshake } from "lucide-react";
 
 function InstagramIcon({ size = 20 }: { size?: number }) {
@@ -119,7 +119,7 @@ export default function ContatoPage() {
                       <p className="text-xs text-luga-text-secondary uppercase tracking-wide font-medium">
                         Instagram
                       </p>
-                      <p className="font-semibold text-luga-dark">@luga_erp</p>
+                      <p className="font-semibold text-luga-dark">{INSTAGRAM_HANDLE}</p>
                     </div>
                   </a>
 
